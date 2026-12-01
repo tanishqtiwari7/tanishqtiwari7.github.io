@@ -164,6 +164,8 @@
   }
 
   .pico-eyes {
+    transform: translate(var(--look-x, 0), var(--look-y, 0));
+    transition: transform 0.12s ease-out;
     display: flex;
     gap: 6px;
     align-items: center;
