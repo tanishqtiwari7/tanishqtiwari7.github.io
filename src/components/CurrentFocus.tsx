@@ -71,9 +71,9 @@ const accentSprites: AccentSprite[] = [
 
 const focusItems: FocusItem[] = [
   {
-    title: "B.Tech, Third Year",
+    title: "B.Tech, Final Year",
     content:
-      "Currently pursuing my B.Tech in software engineering, balancing academics with building real-world products and improving every day.",
+      "Currently in the final year of my B.Tech in Computer Science (class of 2027), balancing academics with building real-world products and improving every day.",
   },
 
   {
