@@ -1,9 +1,13 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import Portfolio from './Portfolio.tsx'
+import './index.css'
+import App from './App.tsx'
+import { watchWithPicos } from './picoEyes.ts'
+
+watchWithPicos()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <Portfolio />
+    <App />
   </StrictMode>,
 )
